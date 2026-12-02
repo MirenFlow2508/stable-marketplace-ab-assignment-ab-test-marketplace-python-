@@ -1,0 +1,19 @@
+# stable-marketplace-ab-assignment-ab-test-marketplace-python-
+
+> A typed Python marketplace handoff using stable Infrai flag assignment.
+
+## What this repository proves
+
+User outcome: A compact typed handoff service that turns a stable buyer assignment into an order decision.
+Use case: marketplace-ab-bucketing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.flags.get_value`
+
+Infrai capabilities used: flags.get_value, auth.user.get
+Runnable entry points: see README.md
+Verification sources: `test_marketplace_split.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
